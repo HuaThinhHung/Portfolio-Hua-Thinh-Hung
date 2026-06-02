@@ -8,37 +8,42 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi everyone! I’m <span className="purple">Soumyajit Behera</span>{" "}
-            from <span className="purple">Bhubaneswar, India</span>.
+            Xin chào! Tôi là{" "}
+            <span className="purple">Hứa Thịnh Hưng</span>, sống và làm việc tại{" "}
+            <span className="purple">TP. Hồ Chí Minh, Việt Nam</span>.
             <br />
-            I’m currently working as a{" "}
-            <span className="purple">Software Developer</span> at{" "}
-            <span className="purple">Juspay</span>.
-            <br />I hold an Integrated M.Sc. (IMSc) in{" "}
-            <span className="purple">Mathematics and Computing</span> from{" "}
-            <span className="purple">BIT Mesra</span>.
+            Hiện tại tôi đang đảm nhận vai trò{" "}
+            <span className="purple">IT Executive & Shopify Developer</span> tại{" "}
+            <span className="purple">HUSSIO</span> — thương hiệu thời trang nam
+            smart casual.
+            <br />
+            Tôi tập trung vào{" "}
+            <span className="purple">Frontend Development</span>,{" "}
+            <span className="purple">Shopify Theme</span>,{" "}
+            <span className="purple">AI Automation</span> và tối ưu hệ thống
+            thương mại điện tử.
             <br />
             <br />
-            Outside of coding, I love engaging in activities that keep me
-            creative and inspired:
+            Ngoài công việc lập trình, tôi còn yêu thích những hoạt động giúp
+            mình giữ được sự sáng tạo và năng lượng tích cực:
           </p>
 
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Playing Games 🎮
+              <ImPointRight /> Khám phá AI &amp; Automation mới
             </li>
             <li className="about-activity">
-              <ImPointRight /> Writing Tech Blogs ✍️
+              <ImPointRight /> Viết content &amp; xây dựng thương hiệu
             </li>
             <li className="about-activity">
-              <ImPointRight /> Traveling and Exploring New Places 🌍
+              <ImPointRight /> Du lịch và trải nghiệm văn hóa mới
             </li>
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Strive to build things that make a difference!"{" "}
+            "Code sạch, tư duy rõ, ship đúng người cần."{" "}
           </p>
-          <footer className="blockquote-footer">Soumyajit</footer>
+          <footer className="blockquote-footer">Hứa Thịnh Hưng</footer>
         </blockquote>
       </Card.Body>
     </Card>

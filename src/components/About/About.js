@@ -24,7 +24,7 @@ function About() {
               }}
             >
               <h1 style={{ fontSize: "2.1em", paddingBottom: "20px" }}>
-                Know Who <strong className="purple">I'M</strong>
+                Biết Thêm Về <strong className="purple">Tôi</strong>
               </h1>
               <Aboutcard />
             </Col>
@@ -37,13 +37,13 @@ function About() {
             </Col>
           </Row>
           <h1 className="project-heading">
-            Professional <strong className="purple">Skillset </strong>
+            Kỹ Năng <strong className="purple">Chuyên Môn </strong>
           </h1>
 
           <Techstack />
 
           <h1 className="project-heading">
-            <strong className="purple">Tools</strong> I use
+            <strong className="purple">Công Cụ</strong> Tôi Đang Dùng
           </h1>
           <Toolstack />
 

@@ -2,12 +2,12 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
-import leaf from "../../Assets/Projects/leaf.png";
-import emotion from "../../Assets/Projects/emotion.png";
-import editor from "../../Assets/Projects/codeEditor.png";
-import chatify from "../../Assets/Projects/chatify.png";
-import suicide from "../../Assets/Projects/suicide.png";
-import bitsOfCode from "../../Assets/Projects/blog.png";
+import hussioNext from "../../Assets/Projects/hussio-nextjs.png";
+import shopifyHussio from "../../Assets/Projects/shopify-hussio.png";
+import hussioKhaoSat from "../../Assets/Projects/hussio-khaosat.png";
+import airbnbNext from "../../Assets/Projects/airbnb-nextjs.png";
+import shoeStore from "../../Assets/Projects/shoe-store.png";
+import hanuNails from "../../Assets/Projects/hanu-nails.png";
 
 function Projects() {
   return (
@@ -15,76 +15,75 @@ function Projects() {
       <Particle />
       <Container>
         <h1 className="project-heading">
-          My Recent <strong className="purple">Works </strong>
+          Dự Án <strong className="purple">Gần Đây </strong>
         </h1>
         <p style={{ color: "white" }}>
-          Here are a few projects I've worked on recently.
+          Đây là một vài dự án tôi đã và đang triển khai gần đây.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={chatify}
+              imgPath={hussioNext}
               isBlog={false}
-              title="Chatify"
-              description="Personal Chat Room or Workspace to share resources and hangout with friends build with react.js, Material-UI, and Firebase. Have features which allows user for realtime messaging, image sharing as well as supports reactions on messages."
-              ghLink="https://github.com/soumyajit4419/Chatify"
-              demoLink="https://chatify-49.web.app/"
+              title="HUSSIO — Next.js Storefront"
+              description="Website thương mại điện tử của thương hiệu thời trang nam smart casual HUSSIO, xây dựng bằng Next.js + TypeScript + Tailwind CSS. Tối ưu UI/UX, mobile-first, SEO-first và Conversion Rate Optimization (CRO) cho hành trình mua hàng mượt mà."
+              ghLink="https://github.com/HuaThinhHung/Hussio_Nextjs"
+              demoLink="https://hussio-nextjs.vercel.app/"
             />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={bitsOfCode}
+              imgPath={shopifyHussio}
               isBlog={false}
-              title="Bits-0f-C0de"
-              description="My personal blog page build with Next.js and Tailwind Css which takes the content from makdown files and renders it using Next.js. Supports dark mode and easy to write blogs using markdown."
-              ghLink="https://github.com/soumyajit4419/Bits-0f-C0de"
-              demoLink="https://blogs.soumya-jit.tech/"
+              title="Shopify HUSSIO Store"
+              description="Tùy biến Shopify Theme cho HUSSIO bằng Liquid, HTML, CSS, JavaScript. Hệ thống section và component tái sử dụng trong Theme Editor, tích hợp Shopify Admin API, Metaobjects, Product Variants và tracking analytics đầy đủ."
+              ghLink="https://github.com/HuaThinhHung/Shopify-Hussio-Store"
+              demoLink="https://shopify-hussio-store.vercel.app/"
             />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={editor}
+              imgPath={hussioKhaoSat}
               isBlog={false}
-              title="Editor.io"
-              description="Online code and markdown editor build with react.js. Online Editor which supports html, css, and js code with instant view of website. Online markdown editor for building README file which supports GFM, Custom Html tags with toolbar and instant preview.Both the editor supports auto save of work using Local Storage"
-              ghLink="https://github.com/soumyajit4419/Editor.io"
-              demoLink="https://editor.soumya-jit.tech/"              
+              title="HUSSIO Khảo Sát Khách Hàng"
+              description="Trang khảo sát thu thập insight khách hàng HUSSIO — phục vụ phát triển sản phẩm và chiến lược marketing. Form mượt mà trên mobile, validate dữ liệu chặt và export kết quả phục vụ phân tích."
+              ghLink="https://github.com/HuaThinhHung/Hussio_Khao_Sat"
+              demoLink="https://hussio-khao-sat.vercel.app/"
             />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={leaf}
+              imgPath={airbnbNext}
               isBlog={false}
-              title="Plant AI"
-              description="Used the plant disease dataset from Kaggle and trained a image classifer model using 'PyTorch' framework using CNN and Transfer Learning with 38 classes of various plant leaves. The model was successfully able to detect diseased and healthy leaves of 14 unique plants. I was able to achieve an accuracy of 98% by using Resnet34 pretrained model."
-              ghLink="https://github.com/soumyajit4419/Plant_AI"
-              demoLink="https://plant49-ai.herokuapp.com/"
+              title="Airbnb Clone — Next.js Capstone"
+              description="Capstone project clone Airbnb full-stack với Next.js + TypeScript ở frontend và Express + ORM ở backend. Hệ thống đặt phòng, xác thực người dùng, tìm kiếm theo địa điểm, upload ảnh và quản trị admin."
+              ghLink="https://github.com/HuaThinhHung/AirBnb_Next_Js"
+              demoLink="https://air-bnb-next-js-ten.vercel.app/"
             />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={suicide}
+              imgPath={shoeStore}
               isBlog={false}
-              title="Ai For Social Good"
-              description="Using 'Natural Launguage Processing' for the detection of suicide-related posts and user's suicide ideation in cyberspace  and thus helping in sucide prevention."
-              ghLink="https://github.com/soumyajit4419/AI_For_Social_Good"
-              // demoLink="https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley" <--------Please include a demo link here
+              title="Shoe Store — E-commerce"
+              description="Dự án e-commerce sneakers responsive với HTML, CSS, JavaScript thuần. Trang sản phẩm, giỏ hàng, lọc theo brand/size và hệ thống thanh toán giả lập. Tối ưu trải nghiệm mua sắm trên cả desktop và mobile."
+              ghLink="https://github.com/HuaThinhHung/Shoe-Store-Project"
+              demoLink="https://shoe-store-project-rosy.vercel.app/"
             />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={emotion}
+              imgPath={hanuNails}
               isBlog={false}
-              title="Face Recognition and Emotion Detection"
-              description="Trained a CNN classifier using 'FER-2013 dataset' with Keras and tensorflow backened. The classifier sucessfully predicted the various types of emotions of human. And the highest accuracy obtained with the model was 60.1%.
-              Then used Open-CV to detect the face in an image and then pass the face to the classifer to predict the emotion of a person."
-              ghLink="https://github.com/soumyajit4419/Face_And_Emotion_Detection"
-              // demoLink="https://blogs.soumya-jit.tech/"      <--------Please include a demo link here 
+              title="Hanu Nails — Salon Website"
+              description="Website đặt lịch cho tiệm nail Hanu Nails với TypeScript + React. Trang dịch vụ, gallery, form đặt lịch và liên hệ tích hợp. Tông màu pastel nhẹ nhàng, ưu tiên trải nghiệm trên mobile của khách hàng nữ."
+              ghLink="https://github.com/HuaThinhHung/Hanu_Nails"
+              demoLink="https://hanu-nails.vercel.app/"
             />
           </Col>
         </Row>
